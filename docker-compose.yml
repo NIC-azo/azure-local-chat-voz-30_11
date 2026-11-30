@@ -1,0 +1,65 @@
+services:
+  ollama:
+    image: ollama/ollama:latest
+    ports:
+      - "${OLLAMA_PORT:-11434}:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    environment:
+      - OLLAMA_KEEP_ALIVE=24h
+    networks:
+      - ti_assistant_net
+
+  backend:
+    build: ./backend
+    ports:
+      - "${BACKEND_PORT}:8000"
+    env_file:
+      - .env
+    depends_on:
+      - ollama
+    volumes:
+      - tts_models:/app/models/tts
+      - whisper_cache:/root/.cache/huggingface
+      - ./knowledge_base:/app/knowledge_base
+    develop:
+      watch:
+        - action: sync
+          path: ./backend/app
+          target: /app/app
+        - action: sync
+          path: ./knowledge_base
+          target: /app/knowledge_base
+        - action: rebuild
+          path: ./backend/requirements.txt
+    networks:
+      - ti_assistant_net
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "${FRONTEND_PORT}:5173"
+    env_file:
+      - .env
+    depends_on:
+      - backend
+    volumes:
+      - /app/node_modules
+    develop:
+      watch:
+        - action: sync
+          path: ./frontend/src
+          target: /app/src
+        - action: rebuild
+          path: ./frontend/package.json
+    networks:
+      - ti_assistant_net
+
+volumes:
+  ollama_data:
+  tts_models:
+  whisper_cache:
+
+networks:
+  ti_assistant_net:
+    driver: bridge

@@ -1,0 +1,198 @@
+[
+  {
+    "id": "TI-01",
+    "categoria": "Redes/VPN",
+    "pregunta": "¿Por qué no puedo conectarme a la VPN corporativa desde casa?",
+    "respuesta": "Primero revisa que tengas internet abriendo cualquier página web. Luego cierra por completo el programa de la VPN, vuelve a abrirlo e inicia sesión con tu correo de la empresa y tu código de verificación. Si sigue sin conectar, apaga tu módem o router treinta segundos, vuelve a encenderlo e intenta de nuevo.",
+    "palabras_clave": ["vpn", "conexión", "remoto", "teletrabajo", "casa", "no conecta"]
+  },
+  {
+    "id": "TI-02",
+    "categoria": "Redes/VPN",
+    "pregunta": "Tengo conexión Wi-Fi pero no tengo acceso a internet ni a los sistemas internos.",
+    "respuesta": "Desactiva el Wi-Fi de tu computadora, espera diez segundos y vuelve a activarlo. Si estás en la oficina, confirma que estés conectado a la red de la empresa y no a la red de invitados. Si el problema continúa, reinicia tu computadora y prueba nuevamente.",
+    "palabras_clave": ["wifi", "sin internet", "red de la empresa", "conectado sin acceso"]
+  },
+  {
+    "id": "TI-03",
+    "categoria": "Redes/VPN",
+    "pregunta": "La conexión por VPN está muy lenta y se corta durante las videollamadas.",
+    "respuesta": "Evita descargas pesadas o ver videos en otra pantalla mientras usas la VPN para trabajar. Si puedes, conecta tu computadora directamente al router con un cable de red en lugar de usar Wi-Fi para tener una señal más estable.",
+    "palabras_clave": ["vpn lenta", "se corta", "videollamada", "teams", "zoom", "cable de red"]
+  },
+  {
+    "id": "TI-04",
+    "categoria": "Redes/VPN",
+    "pregunta": "No puedo entrar a una carpeta compartida de la oficina.",
+    "respuesta": "Asegúrate de estar conectado a la red de la oficina o de tener la VPN encendida si trabajas desde casa. Verifica que hayas escrito bien el nombre de la carpeta y, si sigue sin abrir, pide a soporte técnico que revise si tu usuario tiene permiso para verla.",
+    "palabras_clave": ["carpeta compartida", "archivos", "permisos", "oficina", "acceso"]
+  },
+  {
+    "id": "TI-05",
+    "categoria": "Redes/VPN",
+    "pregunta": "El cable de red no da internet en mi computadora de escritorio.",
+    "respuesta": "Revisa que el cable esté bien enchufado tanto en tu computadora como en la toma de la pared hasta que escuches un clic. Si tienes otro cable disponible, pruébalo para descartar que esté dañado. Si sigue sin dar internet, avisa a soporte técnico indicando en qué escritorio estás.",
+    "palabras_clave": ["cable de red", "internet", "sin señal", "escritorio", "enchufado"]
+  },
+  {
+    "id": "TI-06",
+    "categoria": "Hardware",
+    "pregunta": "Mi computadora está muy lenta, se traba o se congela.",
+    "respuesta": "Guarda tus archivos abiertos y reinicia la computadora para que vuelva a responder con normalidad. Cierra los programas y las pestañas del navegador que no estés usando en ese momento. Si el disco está casi lleno, borra descargas o archivos que ya no necesites.",
+    "palabras_clave": ["computadora lenta", "laptop lenta", "se congela", "se traba", "lenta"]
+  },
+  {
+    "id": "TI-07",
+    "categoria": "Hardware",
+    "pregunta": "El monitor externo no muestra imagen cuando lo conecto a mi laptop.",
+    "respuesta": "Confirma que el monitor esté encendido y bien enchufado a la corriente, y revisa que el cable de video esté firme en ambos lados. Presiona al mismo tiempo la tecla Windows y la letra P para elegir cómo quieres ver la pantalla. Si usas un adaptador, desconéctalo y vuelve a conectarlo.",
+    "palabras_clave": ["monitor externo", "segunda pantalla", "sin imagen", "cable", "pantalla"]
+  },
+  {
+    "id": "TI-08",
+    "categoria": "Hardware",
+    "pregunta": "No se escucha el audio o no funciona mi micrófono en las reuniones.",
+    "respuesta": "Revisa que el volumen de la computadora no esté silenciado y elige tus audífonos o parlantes en la configuración de sonido. Dentro de la aplicación de videollamada, selecciona el micrófono correcto y haz una prueba rápida. Si usas audífonos por cable o inalámbricos, desconéctalos y vuelve a conectarlos.",
+    "palabras_clave": ["audio", "micrófono", "audífonos", "sonido", "reunión", "no me escuchan"]
+  },
+  {
+    "id": "TI-09",
+    "categoria": "Hardware",
+    "pregunta": "La batería de mi laptop se descarga rápido o no carga cuando la conecto.",
+    "respuesta": "Verifica que el cargador esté bien unido en todas sus partes y prueba conectarlo en otro enchufe de la pared. Asegúrate de enchufarlo en la entrada correcta de carga de tu laptop. Si la luz de carga no enciende o la batería dura muy poco, solicita un reemplazo a soporte técnico.",
+    "palabras_clave": ["batería", "cargador", "no carga", "se descarga", "laptop"]
+  },
+  {
+    "id": "TI-10",
+    "categoria": "Software/Office",
+    "pregunta": "Outlook no envía ni recibe correos electrónicos.",
+    "respuesta": "Revisa en la parte inferior de Outlook si dice que está sin conexión; si es así, vuelve a activarlo desde la pestaña de enviar y recibir. Verifica que tengas internet abriendo una página web. Si sigue igual o te pide clave otra vez, cierra Outlook por completo y vuelve a abrirlo.",
+    "palabras_clave": ["outlook", "correo", "email", "no envía", "no recibe", "sin conexión"]
+  },
+  {
+    "id": "TI-11",
+    "categoria": "Software/Office",
+    "pregunta": "Excel o Word muestra un aviso de producto sin licencia o pide activación.",
+    "respuesta": "Abre Excel o Word, entra a la opción Cuenta en el menú Archivo y revisa qué correo aparece conectado. Si ves un correo personal, cierra esa sesión e inicia sesión con tu correo de la empresa. Luego cierra y vuelve a abrir el programa para que active la licencia.",
+    "palabras_clave": ["office", "excel", "word", "licencia", "activación", "producto sin licencia"]
+  },
+  {
+    "id": "TI-12",
+    "categoria": "Software/Office",
+    "pregunta": "Teams no carga mis mensajes, queda en blanco o falla al compartir pantalla.",
+    "respuesta": "Cierra Teams por completo haciendo clic derecho sobre su ícono y eligiendo Salir, y luego vuelve a abrirlo. Mientras tanto, también puedes entrar a Teams desde tu navegador web para no perder tu reunión. Si el error continúa, pide a soporte técnico que reinicie la aplicación en tu equipo.",
+    "palabras_clave": ["teams", "pantalla en blanco", "compartir pantalla", "chat", "videollamada"]
+  },
+  {
+    "id": "TI-13",
+    "categoria": "Software/Office",
+    "pregunta": "Necesito instalar un programa nuevo en mi computadora de trabajo.",
+    "respuesta": "Por seguridad, no es posible instalar programas por cuenta propia en los equipos de trabajo. Primero busca si el programa ya aparece en la tienda interna de aplicaciones de la empresa. Si no está ahí, envía una solicitud a soporte técnico indicando el nombre del programa y la aprobación de tu jefe.",
+    "palabras_clave": ["instalar programa", "software", "aplicación", "permiso", "descargar"]
+  },
+  {
+    "id": "TI-14",
+    "categoria": "Cuentas/Accesos",
+    "pregunta": "Olvidé mi contraseña o mi cuenta quedó bloqueada.",
+    "respuesta": "Si olvidaste tu contraseña, usa la opción de recuperar clave en la pantalla de inicio de sesión con tu correo o teléfono registrado. Si tu cuenta se bloqueó por varios intentos fallidos, espera quince minutos para que se desbloquee sola. Si necesitas entrar de inmediato, comunícate con soporte técnico para ayudarte.",
+    "palabras_clave": ["contraseña", "clave", "cuenta bloqueada", "desbloqueo", "olvidé", "entrar"]
+  },
+  {
+    "id": "TI-15",
+    "categoria": "Cuentas/Accesos",
+    "pregunta": "Cambié de celular y ya no me llegan los códigos de verificación.",
+    "respuesta": "Al cambiar de teléfono debes volver a registrar la aplicación de códigos de seguridad en tu cuenta de la empresa. Si todavía tienes el celular anterior encendido, entra a las opciones de seguridad de tu cuenta para agregar el nuevo. Si ya no tienes el equipo anterior, pide a soporte técnico que reinicie tu verificación.",
+    "palabras_clave": ["código", "celular nuevo", "verificación", "autenticador", "mfa", "doble factor"]
+  },
+  {
+    "id": "TI-16",
+    "categoria": "Cuentas/Accesos",
+    "pregunta": "No tengo acceso a un correo compartido o a una carpeta de SharePoint.",
+    "respuesta": "Para entrar a un correo compartido o a un sitio interno necesitas primero la autorización del encargado de esa área. Envía una solicitud al portal de soporte indicando el nombre del correo o sitio y si necesitas solo leer o también editar archivos. Una vez aprobado, el acceso se activa en unos treinta minutos.",
+    "palabras_clave": ["correo compartido", "buzón", "sharepoint", "permisos", "acceso"]
+  },
+  {
+    "id": "TI-17",
+    "categoria": "Cuentas/Accesos",
+    "pregunta": "Mi contraseña está por vencer, cómo la cambio.",
+    "respuesta": "Si estás en la oficina o conectado a la VPN, presiona al mismo tiempo las teclas Control, Alt y Suprimir y elige Cambiar contraseña. También puedes cambiarla desde la página web de tu cuenta de la empresa en el apartado de seguridad. Elige una clave nueva de al menos doce caracteres que combine letras, números y un símbolo.",
+    "palabras_clave": ["cambiar contraseña", "vence", "expira", "clave nueva", "seguridad"]
+  },
+  {
+    "id": "TI-18",
+    "categoria": "Impresoras",
+    "pregunta": "Mandé a imprimir un documento pero no sale y la impresora se quedó atascada.",
+    "respuesta": "Abre la lista de documentos pendientes desde el ícono de la impresora junto al reloj y cancela los archivos que están en espera. Revisa en la pantalla de la impresora si le falta papel, tinta o si tiene una hoja trabada. Cuando todo esté listo, vuelve a enviar tu documento.",
+    "palabras_clave": ["impresora", "no imprime", "atascada", "cola de impresión", "documentos"]
+  },
+  {
+    "id": "TI-19",
+    "categoria": "Impresoras",
+    "pregunta": "Cómo agrego o instalo la impresora de mi piso u oficina.",
+    "respuesta": "Asegúrate de estar conectado a la red de la oficina antes de buscar la impresora. Entra a la configuración de tu computadora, abre el apartado de Impresoras y escáneres y haz clic en Agregar dispositivo. Elige el nombre que aparece pegado en la impresora física para que quede lista para usar.",
+    "palabras_clave": ["agregar impresora", "instalar impresora", "piso", "oficina", "configurar"]
+  },
+  {
+    "id": "TI-20",
+    "categoria": "Impresoras",
+    "pregunta": "La impresora marca atasco de papel o que se acabó el tóner.",
+    "respuesta": "Abre con cuidado la compuerta que indica la pantalla de la impresora y retira el papel trabado jalando suave sin romperlo. Cierra bien la tapa hasta que desaparezca el aviso en la pantalla. Si indica que se acabó el tóner o tinta, anota el nombre del equipo y pide el repuesto a soporte técnico.",
+    "palabras_clave": ["atasco de papel", "tóner", "tinta", "error impresora", "papel trabado"]
+  },
+  {
+    "id": "TI-21",
+    "categoria": "Impresoras",
+    "pregunta": "Cómo escaneo un documento en la impresora para enviarlo a mi correo.",
+    "respuesta": "Coloca tus hojas en la impresora y elige la opción Escanear a correo en su pantalla. Selecciona tu nombre o escribe tu correo de la empresa y presiona Iniciar. Si no te llega después de cinco minutos, revisa tu carpeta de correo no deseado.",
+    "palabras_clave": ["escanear", "escáner", "enviar a correo", "pdf", "digitalizar"]
+  },
+  {
+    "id": "TI-22",
+    "categoria": "Seguridad",
+    "pregunta": "Recibí un correo extraño o sospechoso que parece un engaño o phishing.",
+    "respuesta": "No abras ningún enlace ni descargues los archivos de ese correo, y tampoco respondas al remitente. Usa el botón de Reportar correo sospechoso en Outlook para enviarlo al equipo de seguridad. Si llegaste a escribir tu contraseña en ese enlace, cámbiala de inmediato y avisa urgente a soporte técnico.",
+    "palabras_clave": ["phishing", "correo sospechoso", "engaño", "fraude", "enlace extraño"]
+  },
+  {
+    "id": "TI-23",
+    "categoria": "Seguridad",
+    "pregunta": "El antivirus bloqueó un archivo o mostró una alerta de amenaza.",
+    "respuesta": "No intentes desactivar el antivirus ni abrir ese archivo en otra computadora. Toma una foto o anota el nombre del archivo que apareció en el aviso. Reporta el mensaje a soporte técnico para que revisen si el archivo es seguro o debe eliminarse.",
+    "palabras_clave": ["antivirus", "virus", "alerta", "archivo bloqueado", "amenaza"]
+  },
+  {
+    "id": "TI-24",
+    "categoria": "Seguridad",
+    "pregunta": "La computadora me pide una clave de recuperación de BitLocker al encender.",
+    "respuesta": "No reinicies el equipo muchas veces seguidas ni intentes borrar el disco. Desde tu celular u otra computadora, comunícate con soporte técnico y dales el código identificador que aparece en la pantalla azul. Con ese dato te entregarán tu clave de recuperación para desbloquear el equipo.",
+    "palabras_clave": ["bitlocker", "clave de recuperación", "pantalla azul", "código", "desbloquear"]
+  },
+  {
+    "id": "TI-25",
+    "categoria": "Seguridad",
+    "pregunta": "Puedo conectar una memoria USB personal en mi computadora del trabajo.",
+    "respuesta": "Por seguridad, las memorias USB personales suelen estar bloqueadas para proteger la información de la empresa. Para pasar archivos autorizados usa tus carpetas en la nube corporativa como OneDrive o SharePoint. Si necesitas usar una memoria USB por trabajo, pide una autorización formal a soporte técnico.",
+    "palabras_clave": ["usb", "memoria", "pendrive", "bloqueado", "onedrive"]
+  },
+  {
+    "id": "TI-26",
+    "categoria": "Hardware",
+    "pregunta": "Mi computadora se apagó de repente y no quiere volver a prender o encender.",
+    "respuesta": "Revisa que el cargador o cable de corriente esté bien enchufado a la pared y a la computadora, y prueba en otro tomacorriente. Mantén presionado el botón de encendido durante diez segundos seguidos, suéltalo y vuelve a presionarlo una vez. Si sigue sin encender ninguna luz, comunícate con soporte técnico desde otro dispositivo para revisar el equipo.",
+    "palabras_clave": ["se apagó", "no prende", "no enciende", "de repente", "se desconectó", "apagada"]
+  },
+  {
+    "id": "TI-27",
+    "categoria": "Hardware",
+    "pregunta": "Mi computadora está encendida pero la pantalla se quedó completamente negra.",
+    "respuesta": "Mueve el mouse o presiona una tecla para comprobar que no esté suspendida, y sube el brillo de la pantalla. Si tienes un monitor o proyector conectado, desconéctalo para ver si regresa la imagen. Si la pantalla sigue negra, apaga el equipo manteniendo presionado el botón de encendido diez segundos y vuelve a prenderlo.",
+    "palabras_clave": ["pantalla negra", "sin imagen", "no se ve", "encendida", "negra"]
+  },
+  {
+    "id": "TI-28",
+    "categoria": "Cuentas/Accesos",
+    "pregunta": "Ya probé las indicaciones básicas y mi problema sigue sin solucionarse.",
+    "respuesta": "Cuando los pasos básicos no resuelven la falla, es necesario que un técnico revise tu equipo o cuenta directamente. Comunícate con la mesa de ayuda desde otro teléfono o computadora disponible e indícales qué falla tienes y qué pruebas ya realizaste para atenderte más rápido.",
+    "palabras_clave": ["no funciona", "sigue igual", "ayuda técnico", "soporte humano", "no se soluciona"]
+  }
+]
